@@ -13,7 +13,7 @@
 		"check": "npm test && npm run typecheck && npm run lint:package"
 	},
 	"devDependencies": {
-		"@arethetypeswrong/cli": "0.18.5",
+		"@arethetypeswrong/cli": "0.18.6",
 		"publint": "0.3.25",
 		"@nsudhanva/sudhanva": "file:./cli",
 		"typescript": "7.0.2"
